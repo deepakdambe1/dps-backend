@@ -21,22 +21,22 @@ databaseChangeLog:
                     nullable: false
               - column:
                   name: degree
-                  type: CHAR(10)
+                  type: VARCHAR(10)
                   constraints:
                     nullable: true
               - column:
                   name: specialization
-                  type: CHAR(25)
+                  type: VARCHAR(25)
                   constraints:
                     nullable: true
               - column:
                   name: phone
-                  type: CHAR(11)
+                  type: VARCHAR(11)
                   constraints:
                     nullable: true
               - column:
                   name: email
-                  type: CHAR(25)
+                  type: VARCHAR(25)
                   constraints:
                     nullable: true
               - column:
@@ -46,7 +46,7 @@ databaseChangeLog:
                     nullable: true
               - column:
                   name: doctor_id
-                  type: CHAR(11)
+                  type: VARCHAR(11)
                   constraints:
                     nullable: true
               - column:
@@ -66,7 +66,7 @@ databaseChangeLog:
                     nullable: true
               - column:
                   name: created_by
-                  type: CHAR(25)
+                  type: VARCHAR(25)
                   constraints:
                     nullable: true
               - column:
@@ -95,48 +95,48 @@ databaseChangeLog:
                     nullable: false
               - column:
                   name: username
-                  type: CHAR(12)
+                  type: VARCHAR(12)
                   constraints:
                     nullable: false
                     unique: true
               - column:
                   name: password
-                  type: CHAR(12)
+                  type: VARCHAR(12)
                   constraints:
                     nullable: false
               - column:
                   name: role
-                  type: CHAR(10)
+                  type: VARCHAR(10)
                   constraints:
                     nullable: false
               - column:
-                  name: firstName
-                  type: CHAR(25)
+                  name: first_name
+                  type: VARCHAR(25)
                   constraints:
                     nullable: true
               - column:
-                  name: lastName
-                  type: CHAR(25)
+                  name: last_name
+                  type: VARCHAR(25)
                   constraints:
                     nullable: true
               - column:
-                  name: mobileNo
-                  type: CHAR(12)
+                  name: mobile_no
+                  type: VARCHAR(12)
                   constraints:
                     nullable: true
               - column:
-                  name: aadharCard
-                  type: CHAR(12)
+                  name: aadhar_card
+                  type: VARCHAR(12)
                   constraints:
                     nullable: true
               - column:
                   name: city
-                  type: CHAR(25)
+                  type: VARCHAR(25)
                   constraints:
                     nullable: true
               - column:
                   name: area
-                  type: CHAR(25)
+                  type: VARCHAR(25)
                   constraints:
                     nullable: true
               - column:
@@ -145,12 +145,12 @@ databaseChangeLog:
                   constraints:
                     nullable: true
               - column:
-                  name: createdAt
+                  name: created_at
                   type: DATETIME
                   constraints:
                     nullable: true
               - column:
-                  name: lastLoginAt
+                  name: last_login_at
                   type: DATETIME
                   constraints:
                     nullable: true
@@ -185,12 +185,12 @@ databaseChangeLog:
                     nullable: true
               - column:
                   name: blood_group
-                  type: CHAR(5)
+                  type: VARCHAR(5)
                   constraints:
                     nullable: true
               - column:
                   name: marital_status
-                  type: CHAR(20)
+                  type: VARCHAR(20)
                   constraints:
                     nullable: true
               - column:
@@ -200,7 +200,7 @@ databaseChangeLog:
                     nullable: true
               - column:
                   name: created_by
-                  type: CHAR(25)
+                  type: VARCHAR(25)
                   constraints:
                     nullable: false
               - column:
@@ -367,7 +367,7 @@ databaseChangeLog:
                     nullable: true
               - column:
                   name: created_by
-                  type: CHAR(25)
+                  type: VARCHAR(25)
                   constraints:
                     nullable: true
               - column:
@@ -435,7 +435,7 @@ databaseChangeLog:
                     nullable: true
               - column:
                   name: created_by
-                  type: CHAR(25)
+                  type: VARCHAR(25)
                   constraints:
                     nullable: true
               - column:

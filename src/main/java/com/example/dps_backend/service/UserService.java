@@ -33,7 +33,6 @@ public class UserService {
     public Users updateUser(Long id, Users user) {
         Optional<Users> existingUser = userRepository.findById(id);
         if (existingUser.isPresent()) {
-            user.setId(id);
             return userRepository.save(user);
         }
         return null;

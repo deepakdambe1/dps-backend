@@ -28,17 +28,17 @@ public class Users {
     @Column(name = "role", length = 10, nullable = false)
     private String role;
 
-    @Column(name = "firstName", length = 25)
-    private String firstName;
+    @Column(name = "first_name", length = 25)
+    private String first_name;
 
-    @Column(name = "lastName", length = 25)
-    private String lastName;
+    @Column(name = "last_name", length = 25)
+    private String last_name;
 
-    @Column(name = "mobileNo", length = 12)
-    private String mobileNo;
+    @Column(name = "mobile_no", length = 12)
+    private String mobile_no;
 
-    @Column(name = "aadharCard", length = 12)
-    private String aadharCard;
+    @Column(name = "aadhar_card", length = 12)
+    private String aadhar_card;
 
     @Column(name = "city", length = 25)
     private String city;
@@ -50,11 +50,11 @@ public class Users {
     @Column(name = "gender", length = 10)
     private Gender gender;
 
-    @Column(name = "createdAt")
-    private LocalDateTime createdAt;
+    @Column(name = "created_at")
+    private LocalDateTime created_at;
 
-    @Column(name = "lastLoginAt")
-    private LocalDateTime lastLoginAt;
+    @Column(name = "last_login_at")
+    private LocalDateTime last_login_at;
 
     @OneToOne(mappedBy = "user", cascade = CascadeType.ALL)
     private Doctor doctor;
@@ -66,6 +66,13 @@ public class Users {
         MALE,
         FEMALE,
         OTHER
+    }
+
+    public enum Role {
+        ADMIN,
+        DOCTOR,
+        PATIENT,
+        RECEPTIONIST
     }
 }
 

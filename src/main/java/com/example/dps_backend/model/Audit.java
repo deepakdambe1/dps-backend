@@ -21,7 +21,7 @@ public class Audit {
     private String exceptionDetails;
 
     @Column(name = "created_at")
-    private LocalDateTime createdAt;
+    private LocalDateTime created_at;
 
     @Column(name = "created_by", length = 25)
     private String createdBy;

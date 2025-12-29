@@ -15,7 +15,13 @@ public class UserService {
     private UserRepository userRepository;
 
     public Users createUser(Users user) {
-        return userRepository.save(user);
+        try{
+            return userRepository.save(user);
+        } catch (Exception ex ){
+            ex.printStackTrace();
+        }
+        return null;
+
     }
 
     public Optional<Users> getUserById(Long id) {

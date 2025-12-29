@@ -27,23 +27,23 @@
 
 ===================================================================================================
 [
-  {
-    "id" : 1,
-    "username" : "9876543210",
-    "password" : "xxx",
-    "role" : "ADMIN",
-    "first_name" : "aaa",
-    "last_name" : "zzz",
-    "mobile_no" : "9876543210",
-    "aadhar_card" : "123456789",
-    "city" : "pune",
-    "area" : "pune",
-    "gender" : "MALE",
-    "created_at" : "2025-12-27T17:28:00.239039",
-    "last_login_at" : null,
-    "doctor" : null,
-    "patient" : null
-  },
+      {
+        "id" : 1,
+        "username" : "9876543210",
+        "password" : "xxx",
+        "role" : "ADMIN",
+        "first_name" : "aaa",
+        "last_name" : "zzz",
+        "mobile_no" : "9876543210",
+        "aadhar_card" : "123456789",
+        "city" : "pune",
+        "area" : "pune",
+        "gender" : "MALE",
+        "created_at" : "2025-12-27T17:28:00.239039",
+        "last_login_at" : null,
+        "doctor" : null,
+        "patient" : null
+      },
   {
     "id" : 2,
     "username" : "9876543211",

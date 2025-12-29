@@ -23,7 +23,7 @@ public class UserService {
     }
 
     public Users getUserByUsername(String username) {
-        return userRepository.findByUsername(username);
+        return userRepository.findByUsername(username).orElse(null);
     }
 
     public List<Users> getAllUsers() {

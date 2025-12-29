@@ -138,7 +138,7 @@ class AppointmentControllerTest {
         appointment.setStatus(status);
         appointment.setDocMobNo("1234567890");
         appointment.setCreatedBy("admin");
-        appointment.setCreatedAt(LocalDateTime.now());
+        appointment.setCreated_at(LocalDateTime.now());
 
         // Create mock Doctor and Patient objects
         Doctor doctor = new Doctor();

@@ -101,7 +101,7 @@ databaseChangeLog:
                     unique: true
               - column:
                   name: password
-                  type: VARCHAR(12)
+                  type: VARCHAR
                   constraints:
                     nullable: false
               - column:

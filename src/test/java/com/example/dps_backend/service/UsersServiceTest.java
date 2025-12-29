@@ -61,7 +61,7 @@ class UsersServiceTest {
     void getUserByUsername_returnsUserFromRepository() {
         String username = "alice";
         Users user = mock(Users.class);
-        when(userRepository.findByUsername(username)).thenReturn(user);
+        when(userRepository.findByUsername(username)).thenReturn(Optional.ofNullable(user));
 
         Users result = userService.getUserByUsername(username);
 
